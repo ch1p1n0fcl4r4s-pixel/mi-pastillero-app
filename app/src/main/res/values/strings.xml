@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">Mi Pastillero</string>
+
+    <!-- Secciones -->
+    <string name="titulo_hoy">Hoy</string>
+    <string name="titulo_medicamentos">Medicamentos</string>
+    <string name="titulo_historial">Historial</string>
+    <string name="titulo_nuevo">Nuevo medicamento</string>
+    <string name="titulo_editar">Editar medicamento</string>
+
+    <!-- Hoy -->
+    <string name="resumen_hoy">Llevas %1$d de %2$d tomas</string>
+    <string name="hoy_vacio">No tienes tomas para hoy.\nAgrega tus medicamentos en la pestaña Medicamentos.</string>
+    <string name="la_tome">La tomé</string>
+    <string name="omitir">Omitir</string>
+    <string name="deshacer">Deshacer</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_atrasada">Atrasada</string>
+    <string name="estado_tomada">Tomada</string>
+    <string name="estado_omitida">Omitida</string>
+    <string name="desc_toma">%1$s, %2$s, %3$s, %4$s</string>
+
+    <!-- Medicamentos -->
+    <string name="medicamentos_vacio">Todavía no registras ningún medicamento.\nToca Agregar para empezar.</string>
+    <string name="agregar">Agregar</string>
+    <string name="pausado">Recordatorios en pausa</string>
+
+    <plurals name="quedan_pastillas">
+        <item quantity="one">Queda %d pastilla</item>
+        <item quantity="many">Quedan %d pastillas</item>
+        <item quantity="other">Quedan %d pastillas</item>
+    </plurals>
+
+    <!-- Formulario -->
+    <string name="campo_nombre">Nombre del medicamento</string>
+    <string name="campo_nombre_ayuda">Ej. Metformina 850 mg</string>
+    <string name="campo_dosis">Dosis</string>
+    <string name="campo_dosis_ayuda">Ej. 1 tableta, 10 ml</string>
+    <string name="campo_notas">Indicaciones (opcional)</string>
+    <string name="campo_notas_ayuda">Ej. Con alimentos, no tomar con leche</string>
+    <string name="campo_existencias">Pastillas disponibles (opcional)</string>
+    <string name="campo_existencias_ayuda">Te avisamos cuando queden pocas</string>
+    <string name="horarios">Horarios</string>
+    <string name="sin_horarios">Agrega al menos una hora</string>
+    <string name="agregar_hora">Agregar hora</string>
+    <string name="repetir_cada">Cada cierto tiempo</string>
+    <string name="repetir_titulo">¿Cada cuánto lo tomas?</string>
+    <string name="cada_n_horas">Cada %1$d horas</string>
+    <string name="elegir_hora">¿A qué hora lo tomas?</string>
+    <string name="max_horarios">Máximo 8 horarios por medicamento</string>
+    <string name="desc_quitar_hora">Quitar %1$s</string>
+    <string name="recordatorios_activos">Recordatorios activos</string>
+    <string name="recordatorios_activos_ayuda">Desactívalo si suspendiste el tratamiento por un tiempo</string>
+    <string name="guardar">Guardar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar_titulo">¿Eliminar %1$s?</string>
+    <string name="eliminar_mensaje">También se borrará su historial de tomas.</string>
+    <string name="error_nombre">Escribe el nombre</string>
+    <string name="error_dosis">Escribe cuánto tomas</string>
+    <string name="error_horarios">Agrega al menos una hora</string>
+
+    <!-- Historial -->
+    <string name="cumplimiento_semana">Cumplimiento de los últimos 7 días</string>
+    <string name="porcentaje">%1$d%%</string>
+    <string name="mensaje_excelente">¡Muy bien! Casi no te has saltado ninguna toma.</string>
+    <string name="mensaje_bien">Vas bien, pero hay algunas tomas olvidadas.</string>
+    <string name="mensaje_mejorar">Se te han pasado varias tomas. Revisa tus horarios o pide ayuda a un familiar.</string>
+    <string name="hoy">Hoy</string>
+    <string name="ayer">Ayer</string>
+    <string name="sin_tomas_programadas">Sin tomas programadas</string>
+    <string name="detalle_dia">%1$d de %2$d tomas</string>
+    <string name="compartir_reporte">Compartir con mi médico o familiar</string>
+    <string name="compartir_con">Compartir con…</string>
+    <string name="reporte_titulo">Reporte de Mi Pastillero</string>
+    <string name="reporte_cumplimiento">Cumplimiento de los últimos 7 días: %1$d%%</string>
+    <string name="reporte_linea">%1$s: %2$d de %3$d tomas</string>
+
+    <!-- Notificaciones -->
+    <string name="canal_tomas">Recordatorios de tomas</string>
+    <string name="canal_tomas_desc">Avisos a la hora de cada medicamento</string>
+    <string name="canal_avisos">Avisos de existencias</string>
+    <string name="canal_avisos_desc">Cuando quedan pocas pastillas</string>
+    <string name="notif_titulo">Son las %1$s, hora de tu medicamento</string>
+    <string name="notif_texto">%1$s de %2$s</string>
+    <string name="notif_pocas_titulo">Se está acabando %1$s</string>
+    <string name="accion_ya_la_tome">Ya la tomé</string>
+    <string name="accion_posponer">En %1$d min</string>
+
+    <!-- Permisos -->
+    <string name="permiso_titulo">Permitir notificaciones</string>
+    <string name="permiso_mensaje">Sin este permiso la app no puede avisarte cuando sea hora de tomar tu medicamento.</string>
+    <string name="permitir">Permitir</string>
+    <string name="ahora_no">Ahora no</string>
+    <string name="sin_permiso_titulo">Las notificaciones están desactivadas</string>
+    <string name="sin_permiso_mensaje">Puedes seguir usando la app, pero no recibirás los avisos. Para activarlos ve a Ajustes → Aplicaciones → Mi Pastillero → Notificaciones.</string>
+    <string name="entendido">Entendido</string>
+</resources>

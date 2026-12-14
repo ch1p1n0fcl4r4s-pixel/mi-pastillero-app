@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="estado_pendiente">#B2CCC2</color>
+    <color name="estado_atrasada">#FFB4AB</color>
+    <color name="estado_tomada">#8DD99A</color>
+    <color name="estado_omitida">#899390</color>
+
+    <color name="texto_secundario">#BFC9C3</color>
+</resources>

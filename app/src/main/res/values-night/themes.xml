@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MiPastillero" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#8AD6BE</item>
+        <item name="colorOnPrimary">#00382D</item>
+        <item name="colorPrimaryContainer">#005142</item>
+        <item name="colorOnPrimaryContainer">#A6F2DA</item>
+        <item name="colorSecondary">#B2CCC2</item>
+        <item name="colorOnSecondary">#1D352E</item>
+        <item name="colorSecondaryContainer">#344C44</item>
+        <item name="colorOnSecondaryContainer">#CDE9DE</item>
+        <item name="colorTertiary">#F7BD48</item>
+        <item name="colorOnTertiary">#402D00</item>
+        <item name="colorTertiaryContainer">#5C4200</item>
+        <item name="colorOnTertiaryContainer">#FFDEA3</item>
+
+        <item name="android:colorBackground">#0E1513</item>
+        <item name="colorOnBackground">#DEE4E0</item>
+        <item name="colorSurface">#0E1513</item>
+        <item name="colorOnSurface">#DEE4E0</item>
+        <item name="colorSurfaceVariant">#3F4945</item>
+        <item name="colorOnSurfaceVariant">#BFC9C4</item>
+        <item name="colorSurfaceContainerLowest">#090F0D</item>
+        <item name="colorSurfaceContainerLow">#171D1B</item>
+        <item name="colorSurfaceContainer">#1B211F</item>
+        <item name="colorSurfaceContainerHigh">#252B29</item>
+        <item name="colorSurfaceContainerHighest">#303634</item>
+        <item name="colorOutline">#899390</item>
+        <item name="colorOutlineVariant">#3F4945</item>
+
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+</resources>

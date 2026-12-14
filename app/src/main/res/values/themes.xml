@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MiPastillero" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verde_primario</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorPrimaryContainer">@color/verde_contenedor</item>
+        <item name="colorOnPrimaryContainer">@color/verde_oscuro</item>
+        <item name="colorSecondary">@color/gris_verde</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="colorSecondaryContainer">@color/gris_verde_contenedor</item>
+        <item name="colorOnSecondaryContainer">@color/gris_verde_oscuro</item>
+        <item name="colorTertiary">@color/ambar</item>
+        <item name="colorOnTertiary">@color/blanco</item>
+        <item name="colorTertiaryContainer">@color/ambar_contenedor</item>
+        <item name="colorOnTertiaryContainer">@color/ambar_oscuro</item>
+
+        <!-- Superficies con un toque verde para que no hereden el gris morado de Material -->
+        <item name="android:colorBackground">#F5FBF7</item>
+        <item name="colorOnBackground">#171D1B</item>
+        <item name="colorSurface">#F5FBF7</item>
+        <item name="colorOnSurface">#171D1B</item>
+        <item name="colorSurfaceVariant">#DBE5E0</item>
+        <item name="colorOnSurfaceVariant">#3F4945</item>
+        <item name="colorSurfaceContainerLowest">#FFFFFF</item>
+        <item name="colorSurfaceContainerLow">#EFF5F1</item>
+        <item name="colorSurfaceContainer">#E9EFEB</item>
+        <item name="colorSurfaceContainerHigh">#E3EAE6</item>
+        <item name="colorSurfaceContainerHighest">#DEE4E0</item>
+        <item name="colorOutline">#6F7975</item>
+        <item name="colorOutlineVariant">#BFC9C4</item>
+
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">?attr/colorSurfaceContainer</item>
+    </style>
+
+    <!-- Textos un poco más grandes de lo normal: buena parte de los usuarios son adultos mayores -->
+    <style name="Texto.Hora" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Texto.Nombre" parent="TextAppearance.Material3.TitleLarge" />
+
+    <style name="Texto.Detalle" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/texto_secundario</item>
+    </style>
+
+</resources>

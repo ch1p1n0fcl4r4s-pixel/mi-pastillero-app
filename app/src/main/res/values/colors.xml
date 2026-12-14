@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Paleta principal: verde azulado, tranquilo y asociado a salud -->
+    <color name="verde_primario">#1F6F5C</color>
+    <color name="verde_contenedor">#A6F2DA</color>
+    <color name="verde_oscuro">#002019</color>
+    <color name="gris_verde">#4B635B</color>
+    <color name="gris_verde_contenedor">#CDE9DE</color>
+    <color name="gris_verde_oscuro">#06201A</color>
+    <color name="ambar">#7A5900</color>
+    <color name="ambar_contenedor">#FFDEA3</color>
+    <color name="ambar_oscuro">#261900</color>
+    <color name="blanco">#FFFFFF</color>
+
+    <!-- Estados de una toma. Se eligieron con contraste suficiente sobre fondo claro (WCAG AA) -->
+    <color name="estado_pendiente">#4B635B</color>
+    <color name="estado_atrasada">#BA1A1A</color>
+    <color name="estado_tomada">#1B6B2F</color>
+    <color name="estado_omitida">#6F7975</color>
+
+    <color name="texto_secundario">#3F4945</color>
+
+    <!-- Fondo del ícono de la app -->
+    <color name="fondo_icono">#1F6F5C</color>
+</resources>

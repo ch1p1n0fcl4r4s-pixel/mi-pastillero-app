@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_hoy"
+        android:icon="@drawable/ic_hoy"
+        android:title="@string/titulo_hoy" />
+    <item
+        android:id="@+id/nav_medicamentos"
+        android:icon="@drawable/ic_lista"
+        android:title="@string/titulo_medicamentos" />
+    <item
+        android:id="@+id/nav_historial"
+        android:icon="@drawable/ic_historial"
+        android:title="@string/titulo_historial" />
+</menu>
